@@ -28,6 +28,4 @@ It demonstrates real-time embedded programming concepts such as display multiple
 
 > If you specify whether your matrix is **Common Cathode** or **Common Anode**, a wiring diagram can be generated.
 
----
 
-## Project Structure
